@@ -8,7 +8,7 @@ by entering your login, password and code from two-factor authentication.
 
 Then your cookies are successfully saved and the full functionality of the bot opens before you.
 
-# **Main function and capapibilities** 
+# **Main functions and capapibilities** 
 
 - Can display rating statistics on graphs
 - There is the possibility of flexible customization for your needs
